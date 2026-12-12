@@ -1,0 +1,19 @@
+
+================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+================================================================================================================================================================
+Mapper                  | Graph                                    | Inconsistencies (Fract... | Time (s)                 
+--------------------------------------------------------------------------------------------------------------------------
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 333.91                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 299.18                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 313.16                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 312.44                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 314.61                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 331.57                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 317.68                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 324.15                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 319.99                   
+TheoreticalBoundsMapper | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 324.36                   
+================================================================================================================================================================
+Total Experiment Time: 3222.06s
+Experiment Complete.

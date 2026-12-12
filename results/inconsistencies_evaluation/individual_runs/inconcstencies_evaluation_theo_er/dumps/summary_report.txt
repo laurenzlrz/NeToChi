@@ -1,0 +1,39 @@
+
+================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+================================================================================================================================================================
+Mapper                  | Graph                                    | Inconsistencies (Fract... | Time (s)                 
+--------------------------------------------------------------------------------------------------------------------------
+TheoreticalBoundsMapper | ER_1024n_0.05p                           | 0.61                      | 218.65                   
+TheoreticalBoundsMapper | ER_1024n_0.05p                           | 0.61                      | 207.33                   
+TheoreticalBoundsMapper | ER_1024n_0.05p                           | 0.61                      | 219.53                   
+TheoreticalBoundsMapper | ER_1024n_0.05p                           | 0.61                      | 236.11                   
+TheoreticalBoundsMapper | ER_1024n_0.05p                           | 0.61                      | 226.79                   
+TheoreticalBoundsMapper | ER_1024n_0.2p                            | 0.73                      | 312.48                   
+TheoreticalBoundsMapper | ER_1024n_0.2p                            | 0.73                      | 331.17                   
+TheoreticalBoundsMapper | ER_1024n_0.2p                            | 0.73                      | 326.89                   
+TheoreticalBoundsMapper | ER_1024n_0.2p                            | 0.73                      | 346.29                   
+TheoreticalBoundsMapper | ER_1024n_0.2p                            | 0.73                      | 311.10                   
+TheoreticalBoundsMapper | ER_256n_0.05p                            | 0.30                      | 10.42                    
+TheoreticalBoundsMapper | ER_256n_0.05p                            | 0.29                      | 11.72                    
+TheoreticalBoundsMapper | ER_256n_0.05p                            | 0.30                      | 11.38                    
+TheoreticalBoundsMapper | ER_256n_0.05p                            | 0.30                      | 10.27                    
+TheoreticalBoundsMapper | ER_256n_0.05p                            | 0.30                      | 12.90                    
+TheoreticalBoundsMapper | ER_256n_0.2p                             | 0.52                      | 11.90                    
+TheoreticalBoundsMapper | ER_256n_0.2p                             | 0.51                      | 11.91                    
+TheoreticalBoundsMapper | ER_256n_0.2p                             | 0.51                      | 10.78                    
+TheoreticalBoundsMapper | ER_256n_0.2p                             | 0.51                      | 11.25                    
+TheoreticalBoundsMapper | ER_256n_0.2p                             | 0.51                      | 11.33                    
+TheoreticalBoundsMapper | ER_512n_0.05p                            | 0.41                      | 33.15                    
+TheoreticalBoundsMapper | ER_512n_0.05p                            | 0.41                      | 36.13                    
+TheoreticalBoundsMapper | ER_512n_0.05p                            | 0.41                      | 35.90                    
+TheoreticalBoundsMapper | ER_512n_0.05p                            | 0.41                      | 34.74                    
+TheoreticalBoundsMapper | ER_512n_0.05p                            | 0.41                      | 37.22                    
+TheoreticalBoundsMapper | ER_512n_0.2p                             | 0.56                      | 51.87                    
+TheoreticalBoundsMapper | ER_512n_0.2p                             | 0.57                      | 51.67                    
+TheoreticalBoundsMapper | ER_512n_0.2p                             | 0.57                      | 50.31                    
+TheoreticalBoundsMapper | ER_512n_0.2p                             | 0.57                      | 48.21                    
+TheoreticalBoundsMapper | ER_512n_0.2p                             | 0.56                      | 46.78                    
+================================================================================================================================================================
+Total Experiment Time: 3291.41s
+Experiment Complete.

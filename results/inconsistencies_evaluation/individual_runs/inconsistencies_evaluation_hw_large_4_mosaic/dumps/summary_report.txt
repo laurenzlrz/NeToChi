@@ -1,0 +1,89 @@
+
+================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+================================================================================================================================================================
+Mapper                                              | Graph                                    | Inconsistencies (Fract... | Time (s)                 
+------------------------------------------------------------------------------------------------------------------------------------------------------
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 317.42                   
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 854.56                   
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 243.49                   
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 401.02                   
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 297.40                   
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.28                      | 21.74                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.28                      | 18.68                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.28                      | 18.47                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.28                      | 18.89                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.29                      | 18.86                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_0.5p             | 0.46                      | 18.64                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_0.5p             | 0.46                      | 16.97                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_0.5p             | 0.46                      | 16.87                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_0.5p             | 0.46                      | 17.51                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_0.5p             | 0.46                      | 17.18                    
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.40                      | 75.71                    
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.40                      | 71.43                    
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.39                      | 65.41                    
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.39                      | 66.23                    
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_0.5p             | 0.40                      | 77.40                    
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 337.75                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 288.64                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 251.03                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 270.45                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 299.88                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 307.24                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 311.35                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 247.29                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 265.09                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_0.5p             | 0.00                      | 297.41                   
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_0.5p             | 0.32                      | 6.67                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_0.5p             | 0.32                      | 4.93                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_0.5p             | 0.06                      | 5.27                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_0.5p             | 0.18                      | 4.96                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_0.5p             | 0.33                      | 5.27                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_0.5p             | 0.81                      | 0.00                     
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 3976.76                  
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 314.07                   
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 1333.52                  
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 326.79                   
+3stepHw_BottomUpkaMinParClusterFunction_TopDown_Opt | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 1824.77                  
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.27                      | 39.98                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.26                      | 24.54                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.31                      | 24.23                    
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.29                      | 4064.16                  
+3stepHw_KaMinPar_CoFanInAddressAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.31                      | 24.11                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_1.0p             | 0.48                      | 501.29                   
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_1.0p             | 0.48                      | 23.27                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_1.0p             | 0.48                      | 23.35                    
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_1.0p             | 0.48                      | 2142.81                  
+3stepHw_KaMinPar_PCA_Opt                            | Mosaic_2048n_2R_4l_128N_1.0p             | 0.48                      | 23.03                    
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.37                      | 148.93                   
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.38                      | 147.61                   
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.36                      | 152.18                   
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.37                      | 11127.67                 
+3stepHw_KaMinPar_PipageRoundingAssigner_Opt         | Mosaic_2048n_2R_4l_128N_1.0p             | 0.37                      | 151.62                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 4590.16                  
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 320.10                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 307.50                   
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 15000.09                 
+3stepHw_KaMinPar_TopDown_Opt                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 317.27                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 1439.42                  
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 334.96                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 302.35                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 331.18                   
+Feedback_KaMinPar_TopDown                           | Mosaic_2048n_2R_4l_128N_1.0p             | 0.00                      | 313.66                   
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_1.0p             | 0.17                      | 10.00                    
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_1.0p             | 0.34                      | 8.52                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_1.0p             | 0.40                      | 8.40                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_1.0p             | 0.19                      | 6.28                     
+Feedback_RandomClusterer_RandomAddressAssigner      | Mosaic_2048n_2R_4l_128N_1.0p             | 0.18                      | 6.15                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.81                      | 0.00                     
+RandomMapper                                        | Mosaic_2048n_2R_4l_128N_1.0p             | 0.81                      | 0.00                     
+================================================================================================================================================================
+Total Experiment Time: 57403.36s
+Experiment Complete.

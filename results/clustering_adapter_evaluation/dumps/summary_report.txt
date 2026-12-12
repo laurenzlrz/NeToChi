@@ -1,0 +1,89 @@
+
+============================================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+============================================================================================================================================================================================
+Mapper                                              | Graph                                    | Accuracy (Clustering)     | Core Dist. Diff. (Clus... | Time (s)                 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_0.5p               | 0.55                      | 0.63                      | 0.22                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_0.5p               | 0.58                      | 0.65                      | 0.08                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_0.5p               | 0.48                      | 0.29                      | 0.05                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_0.5p               | 0.56                      | 0.63                      | 0.08                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_0.5p               | 0.62                      | 0.62                      | 0.08                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_0.5p               | 0.55                      | 0.12                      | 0.21                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_0.5p               | 0.57                      | 0.14                      | 0.07                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_0.5p               | 0.48                      | 0.29                      | 0.05                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_0.5p               | 0.56                      | 0.12                      | 0.07                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_0.5p               | 0.62                      | 0.12                      | 0.08                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_0.5p               | 0.55                      | 0.63                      | 1.00                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_0.5p               | 0.45                      | 0.79                      | 0.53                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_0.5p               | 0.58                      | 0.63                      | 1.05                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_0.5p               | 0.47                      | 0.63                      | 1.55                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_0.5p               | 0.62                      | 0.62                      | 1.55                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_0.5p               | 0.55                      | 0.63                      | 0.47                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_0.5p               | 0.56                      | 0.12                      | 0.51                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_0.5p               | 0.48                      | 0.23                      | 0.80                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_0.5p               | 0.56                      | 0.63                      | 0.49                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_0.5p               | 0.62                      | 0.62                      | 0.53                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_1.0p               | 0.30                      | 0.94                      | 0.06                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_1.0p               | 0.40                      | 0.43                      | 0.06                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_1.0p               | 0.35                      | 0.43                      | 0.06                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_1.0p               | 0.32                      | 0.43                      | 0.06                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_128n_2R_3l_16N_1.0p               | 0.48                      | 0.78                      | 0.06                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_1.0p               | 0.30                      | 0.94                      | 0.06                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_1.0p               | 0.40                      | 0.43                      | 0.05                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_1.0p               | 0.35                      | 0.43                      | 0.06                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_1.0p               | 0.32                      | 0.43                      | 0.06                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_128n_2R_3l_16N_1.0p               | 0.48                      | 0.78                      | 0.06                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_1.0p               | 0.39                      | 0.87                      | 0.45                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_1.0p               | 0.52                      | 0.77                      | 0.53                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_1.0p               | 0.49                      | 0.77                      | 0.46                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_1.0p               | 0.43                      | 0.87                      | 0.55                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_128n_2R_3l_16N_1.0p               | 0.52                      | 0.74                      | 0.45                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_1.0p               | 0.53                      | 0.63                      | 0.45                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_1.0p               | 0.51                      | 0.38                      | 0.80                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_1.0p               | 0.45                      | 0.76                      | 0.67                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_1.0p               | 0.50                      | 0.36                      | 0.44                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_128n_2R_3l_16N_1.0p               | 0.41                      | 0.83                      | 0.53                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_0.5p               | 0.48                      | 0.82                      | 0.16                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_0.5p               | 0.52                      | 0.63                      | 0.17                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_0.5p               | 0.54                      | 0.63                      | 0.12                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_0.5p               | 0.55                      | 0.63                      | 0.17                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_0.5p               | 0.56                      | 0.63                      | 0.12                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_0.5p               | 0.53                      | 0.12                      | 0.16                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_0.5p               | 0.52                      | 0.13                      | 0.16                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_0.5p               | 0.54                      | 0.12                      | 0.13                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_0.5p               | 0.55                      | 0.12                      | 0.17                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_0.5p               | 0.56                      | 0.12                      | 0.13                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_0.5p               | 0.45                      | 0.87                      | 4.24                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_0.5p               | 0.40                      | 0.91                      | 1.94                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_0.5p               | 0.39                      | 0.83                      | 2.35                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_0.5p               | 0.36                      | 0.99                      | 2.80                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_0.5p               | 0.36                      | 1.01                      | 2.74                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_0.5p               | 0.52                      | 0.88                      | 2.82                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_0.5p               | 0.40                      | 0.40                      | 1.74                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_0.5p               | 0.45                      | 0.91                      | 1.88                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_0.5p               | 0.36                      | 0.39                      | 3.26                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_0.5p               | 0.41                      | 0.41                      | 3.19                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_1.0p               | 0.37                      | 0.97                      | 0.26                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_1.0p               | 0.41                      | 0.84                      | 0.24                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_1.0p               | 0.42                      | 0.93                      | 0.32                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_1.0p               | 0.44                      | 0.35                      | 0.25                     
+3stepHw_HCDFill_RandomAddressAssigner_Opt           | Mosaic_256n_2R_3l_32N_1.0p               | 0.41                      | 0.83                      | 0.34                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_1.0p               | 0.55                      | 0.13                      | 0.27                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_1.0p               | 0.45                      | 0.29                      | 0.24                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_1.0p               | 0.52                      | 0.13                      | 0.32                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_1.0p               | 0.46                      | 0.74                      | 0.25                     
+3stepHw_HCDHierarchyFill_RandomAddressAssigner_Opt  | Mosaic_256n_2R_3l_32N_1.0p               | 0.53                      | 0.12                      | 0.37                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_1.0p               | 0.29                      | 1.03                      | 1.69                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_1.0p               | 0.26                      | 1.05                      | 1.41                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_1.0p               | 0.29                      | 0.99                      | 1.30                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_1.0p               | 0.32                      | 1.05                      | 2.09                     
+3stepHw_hSBMFill_RandomAddressAssigner_Opt          | Mosaic_256n_2R_3l_32N_1.0p               | 0.33                      | 0.97                      | 2.01                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_1.0p               | 0.43                      | 0.34                      | 2.70                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_1.0p               | 0.58                      | 0.75                      | 1.55                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_1.0p               | 0.43                      | 0.40                      | 1.38                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_1.0p               | 0.36                      | 0.96                      | 1.29                     
+3stepHw_hSBMHierarchyFill_RandomAddressAssigner_Opt | Mosaic_256n_2R_3l_32N_1.0p               | 0.45                      | 0.37                      | 1.70                     
+============================================================================================================================================================================================
+Total Experiment Time: 65.73s
+Experiment Complete.

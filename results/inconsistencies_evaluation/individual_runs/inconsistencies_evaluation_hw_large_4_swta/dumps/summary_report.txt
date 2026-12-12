@@ -1,0 +1,49 @@
+
+================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+================================================================================================================================================================
+Mapper                                                       | Graph                                    | Inconsistencies (Fract... | Time (s)                 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+BottomUpkaMinParClusterFunction_KL_CONSTRAINED_BISECTION_Opt | sWTA_2048n_16c_128N                      | 0.59                      | 774.82                   
+BottomUpkaMinParClusterFunction_KL_CONSTRAINED_BISECTION_Opt | sWTA_2048n_16c_128N                      | 0.59                      | 1597.63                  
+BottomUpkaMinParClusterFunction_KL_CONSTRAINED_BISECTION_Opt | sWTA_2048n_16c_128N                      | 0.59                      | 803.86                   
+BottomUpkaMinParClusterFunction_KL_CONSTRAINED_BISECTION_Opt | sWTA_2048n_16c_128N                      | 0.59                      | 809.30                   
+BottomUpkaMinParClusterFunction_KL_CONSTRAINED_BISECTION_Opt | sWTA_2048n_16c_128N                      | 0.59                      | 796.21                   
+Feedback_KaMinPar_KL_CONSTRAINED_BISECTION                   | sWTA_2048n_16c_128N                      | 0.46                      | 762.21                   
+Feedback_KaMinPar_KL_CONSTRAINED_BISECTION                   | sWTA_2048n_16c_128N                      | 0.45                      | 3994.15                  
+Feedback_KaMinPar_KL_CONSTRAINED_BISECTION                   | sWTA_2048n_16c_128N                      | 0.46                      | 789.14                   
+Feedback_KaMinPar_KL_CONSTRAINED_BISECTION                   | sWTA_2048n_16c_128N                      | 0.45                      | 742.50                   
+Feedback_KaMinPar_KL_CONSTRAINED_BISECTION                   | sWTA_2048n_16c_128N                      | 0.45                      | 786.96                   
+Feedback_RandomClusterer_RandomAddressAssigner               | sWTA_2048n_16c_128N                      | 0.46                      | 12.85                    
+Feedback_RandomClusterer_RandomAddressAssigner               | sWTA_2048n_16c_128N                      | 0.46                      | 13.18                    
+Feedback_RandomClusterer_RandomAddressAssigner               | sWTA_2048n_16c_128N                      | 0.46                      | 10.72                    
+Feedback_RandomClusterer_RandomAddressAssigner               | sWTA_2048n_16c_128N                      | 0.47                      | 8.41                     
+Feedback_RandomClusterer_RandomAddressAssigner               | sWTA_2048n_16c_128N                      | 0.47                      | 10.88                    
+KaMinPar_CoFanInAddressAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.60                      | 26.35                    
+KaMinPar_CoFanInAddressAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.59                      | 26.15                    
+KaMinPar_CoFanInAddressAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.59                      | 26.90                    
+KaMinPar_CoFanInAddressAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.60                      | 27.52                    
+KaMinPar_CoFanInAddressAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.59                      | 26.02                    
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt                        | sWTA_2048n_16c_128N                      | 0.59                      | 763.98                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt                        | sWTA_2048n_16c_128N                      | 0.59                      | 810.66                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt                        | sWTA_2048n_16c_128N                      | 0.59                      | 829.61                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt                        | sWTA_2048n_16c_128N                      | 0.59                      | 768.90                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt                        | sWTA_2048n_16c_128N                      | 0.59                      | 768.73                   
+KaMinPar_PCA_Opt                                             | sWTA_2048n_16c_128N                      | 0.59                      | 24.59                    
+KaMinPar_PCA_Opt                                             | sWTA_2048n_16c_128N                      | 0.60                      | 24.32                    
+KaMinPar_PCA_Opt                                             | sWTA_2048n_16c_128N                      | 0.59                      | 27.88                    
+KaMinPar_PCA_Opt                                             | sWTA_2048n_16c_128N                      | 0.59                      | 26.22                    
+KaMinPar_PCA_Opt                                             | sWTA_2048n_16c_128N                      | 0.60                      | 25.26                    
+KaMinPar_PipageRoundingAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.60                      | 174.31                   
+KaMinPar_PipageRoundingAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.60                      | 168.47                   
+KaMinPar_PipageRoundingAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.60                      | 182.35                   
+KaMinPar_PipageRoundingAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.59                      | 213.69                   
+KaMinPar_PipageRoundingAssigner_Opt                          | sWTA_2048n_16c_128N                      | 0.60                      | 210.77                   
+RandomMapper                                                 | sWTA_2048n_16c_128N                      | 0.81                      | 0.00                     
+RandomMapper                                                 | sWTA_2048n_16c_128N                      | 0.81                      | 0.00                     
+RandomMapper                                                 | sWTA_2048n_16c_128N                      | 0.81                      | 0.00                     
+RandomMapper                                                 | sWTA_2048n_16c_128N                      | 0.81                      | 0.00                     
+RandomMapper                                                 | sWTA_2048n_16c_128N                      | 0.81                      | 0.00                     
+================================================================================================================================================================
+Total Experiment Time: 17137.72s
+Experiment Complete.

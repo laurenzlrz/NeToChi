@@ -1,5 +1,7 @@
-results/
+results/run*
 result_plots/
+results/**/*.pdf
+results/**/*.png
 
 # CLION stuff
 .idea/

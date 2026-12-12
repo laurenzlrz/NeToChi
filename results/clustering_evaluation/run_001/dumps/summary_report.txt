@@ -1,0 +1,29 @@
+
+============================================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+============================================================================================================================================================================================
+Mapper                        | Graph                                    | Accuracy (Clustering)     | Core Dist. Diff. (Clus... | Time (s)                 
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 1.00                      | 0.25                      | 43.10                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 1.00                      | 0.78                      | 40.78                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 1.00                      | 0.50                      | 61.27                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 1.00                      | 0.50                      | 62.09                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 1.00                      | 0.59                      | 42.83                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 1.00                      | 0.31                      | 122.48                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 1.00                      | 0.17                      | 77.83                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 1.00                      | 0.66                      | 124.63                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 1.00                      | 0.53                      | 52.46                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 0.97                      | 0.62                      | 67.27                    
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.... | 1.00                      | 0.66                      | 174.59                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.... | 1.00                      | 0.63                      | 250.49                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.... | 1.00                      | 0.63                      | 182.25                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.... | 1.00                      | 0.63                      | 142.61                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.... | 1.00                      | 0.06                      | 152.45                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.... | 0.97                      | 0.30                      | 150.65                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.... | 1.00                      | 0.66                      | 450.68                   
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.... | 1.00                      | 0.63                      | 1011.00                  
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.... | 1.00                      | 0.72                      | 12704.62                 
+QAP_RandomAddressAssigner_Opt | Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.... | 1.00                      | 0.17                      | 29582.81                 
+============================================================================================================================================================================================
+Total Experiment Time: 46452.32s
+Experiment Complete.

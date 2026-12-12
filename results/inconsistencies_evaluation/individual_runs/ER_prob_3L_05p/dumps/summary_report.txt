@@ -1,0 +1,69 @@
+
+================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+================================================================================================================================================================
+Mapper                                         | Graph                                    | Inconsistencies (Fract... | Time (s)                 
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Feedback_RandomClusterer_RandomAddressAssigner | ER_1024n_0.15591397849462366p            | 0.59                      | 3.14                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_1024n_0.15591397849462366p            | 0.59                      | 3.94                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_1024n_0.15591397849462366p            | 0.59                      | 3.19                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_1024n_0.15591397849462366p            | 0.59                      | 2.61                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_1024n_0.15591397849462366p            | 0.59                      | 6.02                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_1024n_0.15591397849462366p            | 0.58                      | 132.02                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_1024n_0.15591397849462366p            | 0.58                      | 136.91                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_1024n_0.15591397849462366p            | 0.58                      | 135.10                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_1024n_0.15591397849462366p            | 0.58                      | 129.72                   
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_1024n_0.15591397849462366p            | 0.58                      | 9389.60                  
+TheoreticalBoundsMapper                        | ER_1024n_0.15591397849462366p            | 0.59                      | 1639.20                  
+TheoreticalBoundsMapper                        | ER_1024n_0.15591397849462366p            | 0.59                      | 258.29                   
+TheoreticalBoundsMapper                        | ER_1024n_0.15591397849462366p            | 0.59                      | 265.68                   
+TheoreticalBoundsMapper                        | ER_1024n_0.15591397849462366p            | 0.59                      | 5982.15                  
+TheoreticalBoundsMapper                        | ER_1024n_0.15591397849462366p            | 0.59                      | 17828.33                 
+Feedback_RandomClusterer_RandomAddressAssigner | ER_128n_0.15354330708661418p             | 0.44                      | 0.07                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_128n_0.15354330708661418p             | 0.44                      | 0.06                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_128n_0.15354330708661418p             | 0.43                      | 0.07                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_128n_0.15354330708661418p             | 0.44                      | 0.07                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_128n_0.15354330708661418p             | 0.43                      | 0.18                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_128n_0.15354330708661418p             | 0.39                      | 0.73                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_128n_0.15354330708661418p             | 0.38                      | 0.74                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_128n_0.15354330708661418p             | 0.38                      | 0.75                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_128n_0.15354330708661418p             | 0.38                      | 0.75                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_128n_0.15354330708661418p             | 0.38                      | 0.74                     
+TheoreticalBoundsMapper                        | ER_128n_0.15354330708661418p             | 0.41                      | 3.21                     
+TheoreticalBoundsMapper                        | ER_128n_0.15354330708661418p             | 0.40                      | 3.38                     
+TheoreticalBoundsMapper                        | ER_128n_0.15354330708661418p             | 0.40                      | 3.14                     
+TheoreticalBoundsMapper                        | ER_128n_0.15354330708661418p             | 0.40                      | 3.73                     
+TheoreticalBoundsMapper                        | ER_128n_0.15354330708661418p             | 0.41                      | 3.08                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_256n_0.15490196078431373p             | 0.50                      | 0.49                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_256n_0.15490196078431373p             | 0.51                      | 0.16                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_256n_0.15490196078431373p             | 0.50                      | 0.49                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_256n_0.15490196078431373p             | 0.51                      | 0.15                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_256n_0.15490196078431373p             | 0.50                      | 0.16                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_256n_0.15490196078431373p             | 0.47                      | 3.35                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_256n_0.15490196078431373p             | 0.47                      | 3.10                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_256n_0.15490196078431373p             | 0.47                      | 2.77                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_256n_0.15490196078431373p             | 0.47                      | 2.99                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_256n_0.15490196078431373p             | 0.47                      | 2.73                     
+TheoreticalBoundsMapper                        | ER_256n_0.15490196078431373p             | 0.48                      | 10.95                    
+TheoreticalBoundsMapper                        | ER_256n_0.15490196078431373p             | 0.48                      | 11.90                    
+TheoreticalBoundsMapper                        | ER_256n_0.15490196078431373p             | 0.48                      | 10.45                    
+TheoreticalBoundsMapper                        | ER_256n_0.15490196078431373p             | 0.48                      | 10.40                    
+TheoreticalBoundsMapper                        | ER_256n_0.15490196078431373p             | 0.48                      | 9.89                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_512n_0.15557729941291584p             | 0.55                      | 1.19                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_512n_0.15557729941291584p             | 0.56                      | 1.26                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_512n_0.15557729941291584p             | 0.56                      | 1.02                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_512n_0.15557729941291584p             | 0.56                      | 0.45                     
+Feedback_RandomClusterer_RandomAddressAssigner | ER_512n_0.15557729941291584p             | 0.55                      | 1.21                     
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_512n_0.15557729941291584p             | 0.53                      | 18.99                    
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_512n_0.15557729941291584p             | 0.53                      | 17.57                    
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_512n_0.15557729941291584p             | 0.53                      | 17.66                    
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_512n_0.15557729941291584p             | 0.53                      | 17.70                    
+KaMinPar_KL_CONSTRAINED_BISECTION_Opt          | ER_512n_0.15557729941291584p             | 0.53                      | 18.85                    
+TheoreticalBoundsMapper                        | ER_512n_0.15557729941291584p             | 0.54                      | 44.73                    
+TheoreticalBoundsMapper                        | ER_512n_0.15557729941291584p             | 0.54                      | 47.67                    
+TheoreticalBoundsMapper                        | ER_512n_0.15557729941291584p             | 0.54                      | 45.87                    
+TheoreticalBoundsMapper                        | ER_512n_0.15557729941291584p             | 0.54                      | 46.37                    
+TheoreticalBoundsMapper                        | ER_512n_0.15557729941291584p             | 0.54                      | 45.84                    
+================================================================================================================================================================
+Total Experiment Time: 36345.00s
+Experiment Complete.

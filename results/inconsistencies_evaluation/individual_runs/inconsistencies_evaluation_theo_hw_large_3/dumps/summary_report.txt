@@ -1,0 +1,44 @@
+
+================================================================================================================================================================
+SUMMARY REPORT: PURE RESULTS (Absolute Values)
+================================================================================================================================================================
+Mapper                  | Graph                                    | Inconsistencies (Fract... | Time (s)                 
+--------------------------------------------------------------------------------------------------------------------------
+TheoreticalBoundsMapper | ER_1024n_0.5p                            | 0.77                      | 393.64                   
+TheoreticalBoundsMapper | ER_1024n_0.5p                            | 0.77                      | 2043.43                  
+TheoreticalBoundsMapper | ER_1024n_0.5p                            | 0.77                      | 385.03                   
+TheoreticalBoundsMapper | ER_1024n_0.5p                            | 0.77                      | 1349.17                  
+TheoreticalBoundsMapper | ER_1024n_0.5p                            | 0.77                      | 375.87                   
+TheoreticalBoundsMapper | ER_1024n_1.0p                            | 0.81                      | 26.50                    
+TheoreticalBoundsMapper | ER_1024n_1.0p                            | 0.81                      | 26.52                    
+TheoreticalBoundsMapper | ER_1024n_1.0p                            | 0.81                      | 26.50                    
+TheoreticalBoundsMapper | ER_1024n_1.0p                            | 0.81                      | 26.45                    
+TheoreticalBoundsMapper | ER_1024n_1.0p                            | 0.81                      | 26.48                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_0.5p              | 0.00                      | 157.35                   
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_0.5p              | 0.00                      | 68.79                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_0.5p              | 0.00                      | 53.66                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_0.5p              | 0.00                      | 171.99                   
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_0.5p              | 0.00                      | 83.28                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_1.0p              | 0.00                      | 52.61                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_1.0p              | 0.00                      | 378.15                   
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_1.0p              | 0.00                      | 53.71                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_1.0p              | 0.00                      | 53.68                    
+TheoreticalBoundsMapper | Mosaic_1024n_2R_4l_64N_1.0p              | 0.00                      | 52.76                    
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 0.47                      | 4633.79                  
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 0.47                      | 1218.83                  
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 0.47                      | 1059.14                  
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 0.47                      | 2740.59                  
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps | 0.46                      | 1687.09                  
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 0.30                      | 61.28                    
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 0.30                      | 64.40                    
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 0.30                      | 79.11                    
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 0.30                      | 62.33                    
+TheoreticalBoundsMapper | Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps | 0.30                      | 60.39                    
+TheoreticalBoundsMapper | sWTA_1024n_16c_64N                       | 0.59                      | 90.67                    
+TheoreticalBoundsMapper | sWTA_1024n_16c_64N                       | 0.59                      | 79.84                    
+TheoreticalBoundsMapper | sWTA_1024n_16c_64N                       | 0.59                      | 86.19                    
+TheoreticalBoundsMapper | sWTA_1024n_16c_64N                       | 0.59                      | 67.55                    
+TheoreticalBoundsMapper | sWTA_1024n_16c_64N                       | 0.59                      | 85.09                    
+================================================================================================================================================================
+Total Experiment Time: 17946.65s
+Experiment Complete.

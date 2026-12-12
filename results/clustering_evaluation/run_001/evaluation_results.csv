@@ -1,0 +1,61 @@
+mapper,input_id,seed,metric,value
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,1,Core Dist. Diff. (Clustering),0.25024437927663734
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,1,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,1,Time (s),43.10277700424194
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,2,Core Dist. Diff. (Clustering),0.7820136852394917
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,2,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,2,Time (s),40.77852725982666
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,3,Core Dist. Diff. (Clustering),0.5004887585532747
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,3,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,3,Time (s),61.26735305786133
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,4,Core Dist. Diff. (Clustering),0.5004887585532747
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,4,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,4,Time (s),62.08920383453369
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,5,Core Dist. Diff. (Clustering),0.5943304007820137
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,5,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_0.5p_0.1eps,5,Time (s),42.83022999763489
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,1,Core Dist. Diff. (Clustering),0.6565705911089399
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,1,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,1,Time (s),174.5878689289093
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,2,Core Dist. Diff. (Clustering),0.625305324865657
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,2,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,2,Time (s),250.49187803268433
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,3,Core Dist. Diff. (Clustering),0.625305324865657
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,3,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,3,Time (s),182.25188827514648
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,4,Core Dist. Diff. (Clustering),0.625305324865657
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,4,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,4,Time (s),142.60801005363464
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,5,Core Dist. Diff. (Clustering),0.0625305324865657
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,5,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_0.5p_0.1eps,5,Time (s),152.4474959373474
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,1,Core Dist. Diff. (Clustering),0.3128054740957967
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,1,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,1,Time (s),122.47960615158081
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,2,Core Dist. Diff. (Clustering),0.17204301075268819
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,2,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,2,Time (s),77.82809901237488
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,3,Core Dist. Diff. (Clustering),0.656891495601173
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,3,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,3,Time (s),124.62910413742065
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,4,Core Dist. Diff. (Clustering),0.5317693059628543
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,4,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,4,Time (s),52.460474729537964
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,5,Core Dist. Diff. (Clustering),0.6160725195503421
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,5,Accuracy (Clustering),0.966796875
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_1024n_2R_4l_64N_1.0p_0.1eps,5,Time (s),67.26926589012146
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,1,Core Dist. Diff. (Clustering),0.3032314820468979
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,1,Accuracy (Clustering),0.9658203125
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,1,Time (s),150.6528148651123
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,2,Core Dist. Diff. (Clustering),0.6565705911089399
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,2,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,2,Time (s),450.6777358055115
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,3,Core Dist. Diff. (Clustering),0.625305324865657
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,3,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,3,Time (s),1010.9967889785767
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,4,Core Dist. Diff. (Clustering),0.7191011235955056
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,4,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,4,Time (s),12704.622085094452
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,5,Core Dist. Diff. (Clustering),0.1719589643380557
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,5,Accuracy (Clustering),1.0
+QAP_RandomAddressAssigner_Opt,Noisy_Mosaic_2048n_2R_4l_128N_1.0p_0.1eps,5,Time (s),29582.811421871185
