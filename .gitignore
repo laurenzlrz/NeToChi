@@ -1,6 +1,7 @@
 results/run*
 result_plots/
 results/**/*.pdf
+results/**/*.tex
 results/**/*.png
 
 # CLION stuff
