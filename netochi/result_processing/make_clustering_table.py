@@ -20,8 +20,8 @@ Rows and columns are created dynamically from whatever is in the CSV.
 Input: CSV without header, one row per measurement:
     method, instance, seed, metric, value
 e.g.
-    3stepHw_KaMinPar_RandomAddressAssigner_Opt,Mosaic_1024n_2R_4l_64N_0.5p,1,Accuracy (Clustering),1.0
-    3stepHw_KaMinPar_RandomAddressAssigner_Opt,Mosaic_1024n_2R_4l_64N_0.5p,1,Core Dist. Diff. (Clustering),0.0
+    KaMinPar_RandomAddressAssigner_Opt,Mosaic_1024n_2R_4l_64N_0.5p,1,Accuracy (Clustering),1.0
+    KaMinPar_RandomAddressAssigner_Opt,Mosaic_1024n_2R_4l_64N_0.5p,1,Core Dist. Diff. (Clustering),0.0
 
 Usage: set the variables in the CONFIGURATION block below, then run
     python make_clustering_table.py
@@ -106,6 +106,10 @@ DISPLAY = {
     "hSBM": "hSBM",
     "Random": "Random",
     "MysoreMETIS": "METIS",
+    "SpectralTreeClusterer": "Spectral",
+    "HCDFill": "HCD",
+    "hSBMFill": "hSBM",
+    "METIS": "METIS (Mysore et al.)",
 }
 
 # Sequential blue ramp (light -> dark) used for the cell shading.
@@ -122,9 +126,8 @@ INSTANCE_RE = re.compile(
 # ---------------------------------------------------------------------------
 
 def method_name(raw: str) -> str:
-    """'3stepHw_KaMinPar_RandomAddressAssigner_Opt' -> 'KaMinPar'."""
-    parts = str(raw).split("_")
-    return parts[1] if len(parts) > 1 else str(raw)
+    """'KaMinPar_RandomAddressAssigner_Opt' -> 'KaMinPar'."""
+    return str(raw).split("_")[0]
 
 
 def load(paths):
