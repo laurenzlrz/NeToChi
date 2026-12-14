@@ -4,10 +4,12 @@ from typing import List
 import graph_tool as gt
 import kahypar
 
-from netochi.mapping.three_step_mapping.clustering.clusterer.kaHyPar_cluster import KaHyParHierarchicalClusterer
+from netochi.mapping.three_step_mapping.clustering.clusterer.kaHyPar_cluster import KaHyParHierarchicalClusterer, \
+    kaHyParClusterFunction
 
 
-def kaHyParHyperedgesClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster: List[int] = None, imbalance: float = 0.00) -> List[List[int]]:
+def kaHyParHyperedgesClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster: List[int] = None, imbalance: float = 0.00,
+                                     seed: int = 0) -> List[List[int]]:
     """"
     Extracts an induced cluster subgraph, converts incoming edges per node
     into single hyperedges, and computes a k-way partition via KaHyPar.
@@ -34,6 +36,14 @@ def kaHyParHyperedgesClusterFunction(graph: gt.Graph, num_clusters: int, nodes_i
         # FIX: Use all_neighbors() if undirected, as in_neighbors() is empty in graph-tool for undirected graphs
         neighbors_iter = v_obj.in_neighbors() if is_directed else v_obj.all_neighbors()
         in_neighbors = [int(n) for n in neighbors_iter if int(n) in local_map]
+
+        # Parallel edges mean this is a coarse graph (e.g. from BottomUpClusterer) whose edge
+        # counts encode the connection strength between clusters. A "node + in-neighbours" net
+        # cannot carry these counts (on dense coarse graphs it contains almost every node), so
+        # partition with weighted 2-pin nets instead.
+        if len(set(in_neighbors)) < len(in_neighbors):
+            return kaHyParClusterFunction(graph=graph, num_clusters=num_clusters,
+                                          nodes_in_cluster=nodes_in_cluster, imbalance=imbalance, seed=seed)
 
         if in_neighbors:
             # Group the target node and its sources into a single hyperedge
@@ -87,6 +97,7 @@ def kaHyParHyperedgesClusterFunction(graph: gt.Graph, num_clusters: int, nodes_i
         context.loadINIconfiguration(config_path)
         context.setK(k)
         context.setEpsilon(imbalance)
+        context.setSeed(seed)  # fixed seed for reproducible partitions (seed=-1 would draw a new random seed on every call)
         context.suppressOutput(True)
 
         # Perform Partitioning

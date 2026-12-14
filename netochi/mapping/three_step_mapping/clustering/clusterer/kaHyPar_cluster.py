@@ -1,6 +1,6 @@
 import collections
 import os
-from typing import List
+from typing import Dict, List, Tuple
 import numpy as np
 import graph_tool as gt
 
@@ -10,7 +10,8 @@ from netochi.mapping.three_step_mapping.interfaces import ClustererFixedHw, Clus
 import kahypar
 
 
-def kaHyParClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster: List[int] = None, imbalance: float = 0.00) -> List[List[int]]:
+def kaHyParClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster: List[int] = None, imbalance: float = 0.00,
+                           seed: int = 0) -> List[List[int]]:
     """
     Extracts an induced cluster subgraph, maps it to KaHyPar's in-memory
     hypergraph structures, and computes a k-way partition.
@@ -21,29 +22,36 @@ def kaHyParClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster:
     # KaHyPar requires 0-based contiguous indices for nodes
     local_map = {v_id: i for i, v_id in enumerate(ordered_nodes)}
 
-    hyperedge_indices = [0]
-    hyperedges = []
-    seen_edges = set()
-
-    # Build local hyperedges (standard graph edges with 2 pins)
+    # Count the edges between each unordered pair of nodes. Parallel edges and the two
+    # directions of an edge add up to the pair's weight. This matters for the coarse graphs
+    # built by BottomUpClusterer, which encode the connection strength between clusters as
+    # parallel edges: dropping duplicates would turn them into an unweighted (often complete) graph.
+    pair_weights: Dict[Tuple[int, int], int] = collections.Counter()
+    is_directed = graph.is_directed()
     for v_id in ordered_nodes:
         v_obj = graph.vertex(v_id)
         for n_obj in v_obj.out_neighbors():
             n_id = int(n_obj)
+            # Only include edges fully contained in this cluster; skip self-loops
+            if n_id not in local_map or n_id == v_id:
+                continue
+            # Undirected graphs list each edge from both endpoints: count it once
+            if not is_directed and n_id < v_id:
+                continue
+            pair_weights[(min(v_id, n_id), max(v_id, n_id))] += 1
 
-            # Only include edges fully contained in this cluster
-            if n_id in local_map:
-                # Canonicalize edge to avoid duplicate bidirectional entries
-                edge_tuple = tuple(sorted((v_id, n_id)))
-
-                if edge_tuple not in seen_edges:
-                    seen_edges.add(edge_tuple)
-                    hyperedges.append(local_map[v_id])
-                    hyperedges.append(local_map[n_id])
-                    hyperedge_indices.append(len(hyperedges))
+    # Build local hyperedges (standard graph edges with 2 pins), weighted by edge count
+    hyperedge_indices = [0]
+    hyperedges = []
+    net_weights = []
+    for (a, b), weight in pair_weights.items():
+        hyperedges.append(local_map[a])
+        hyperedges.append(local_map[b])
+        hyperedge_indices.append(len(hyperedges))
+        net_weights.append(weight)
 
     num_vertices = len(ordered_nodes)
-    num_nets = len(seen_edges)
+    num_nets = len(pair_weights)
 
     # Target k partitions
     k = num_clusters
@@ -66,14 +74,14 @@ def kaHyParClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster:
 
     try:
         # Initialize KaHyPar hypergraph in memory
-        # edge weights = 1, node weights = 1
+        # net weights = edge counts, node weights = 1
         hypergraph = kahypar.Hypergraph(
             num_vertices,
             num_nets,
             hyperedge_indices,
             hyperedges,
             k,
-            [1] * num_nets,
+            net_weights,
             [1] * num_vertices
         )
 
@@ -82,6 +90,7 @@ def kaHyParClusterFunction(graph: gt.Graph, num_clusters: int, nodes_in_cluster:
         context.loadINIconfiguration(config_path)
         context.setK(k)
         context.setEpsilon(imbalance)
+        context.setSeed(seed)  # fixed seed for reproducible partitions (seed=-1 would draw a new random seed on every call)
         context.suppressOutput(True)
 
         # Perform Partitioning
