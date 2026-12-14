@@ -35,3 +35,6 @@ class RandomClusterer(ClustererFixedHw[MosaicMappingInput]):
         core = rng.permutation(slots)[:n]
 
         return ClusterAndHwOutput(cluster_assignment=core, num_clusters=n_cores, hw=hw)
+
+    def get_name(self) -> str:
+        return "Random"
