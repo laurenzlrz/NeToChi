@@ -55,6 +55,7 @@ SORT = "mean"                 # row order: "mean" (by SORT_METRIC, best first) o
 SORT_METRIC = "accuracy"      # key in METRICS that defines the row order of all tables
 BOLD_BEST = True              # bold the best mean per column
 SHOW_LEVELS = False           # show the number of routing levels next to each input size
+MAKE_PDF = True               # also compile every table to a PDF in OUT_DIR/pdf (needs pdflatex)
 
 # Graph families: family name in the data -> (file suffix, text for the caption)
 FAMILIES = {
@@ -356,6 +357,7 @@ def main():
     methods = rows(stats)  # same row order in every table
     out_dir = Path(OUT_DIR)
     out_dir.mkdir(parents=True, exist_ok=True)
+    written = []
 
     for mkey, cfg in METRICS.items():
         m_stats = stats[stats["mkey"] == mkey]
@@ -380,8 +382,16 @@ def main():
             tex = build_table(f_stats, cols, f_methods, cfg, vmin, vmax, caption, label)
             out = out_dir / f"clustering_{mkey}_{suffix}.tex"
             out.write_text(tex)
+            written.append(out)
             print(f"wrote {out}: {len(f_methods)} algorithms x {len(cols)} instances, "
                   f"seeds per cell: {sorted(f_stats['count'].unique().tolist())}")
+
+    if MAKE_PDF and written:
+        try:
+            from netochi.result_processing.tex_tables_to_pdf import tables_to_pdf
+        except ImportError:  # run as a plain script from this folder
+            from tex_tables_to_pdf import tables_to_pdf
+        tables_to_pdf(written)
 
 
 if __name__ == "__main__":
